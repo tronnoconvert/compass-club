@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Painel do Compass Club</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#000000">
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="adm.css">
+<style>#palco,#adm .sair{display:none!important}</style>
+</head>
+<body>
+<div id="palco">
+  <aside id="esq"><div data-emb="84"></div><h1>O clube de quem repara nos detalhes</h1><p>Protótipo navegável. Pessoas, preços e negócios são dados de exemplo.</p></aside>
+  <main id="app"><div id="tela"></div><nav id="nav" aria-label="Principal" hidden></nav><div id="cam"></div></main>
+  <aside id="dir"><h2>Ver o app como</h2><button data-a="papel:membro">Membro<small>Gustavo, participante do Club</small></button><button data-a="papel:isaac">Isaac<small>Dono e moderador, no celular</small></button><button data-a="equipe">Painel da equipe<small>Gráficos, membros e moderação, em tela cheia</small></button></aside>
+</div>
+<script src="dados.js"></script>
+<script src="app.js"></script>
+<script src="adm.js"></script>
+<script>CC.A.equipe()</script>
+</body>
+</html>
